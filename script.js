@@ -1,7 +1,11 @@
 function isPalindrome(str){
-    /* Seu código aqui */
+    const normalized = str.toLowerCase().replace(/[^a-záàâãéèêíïóôõöúçñ]/g, "");
+    const reversed = normalized.split("").reverse().join("");
+    return normalized === reversed;
 }
 
 function arrayMaxMin(arr){
-    /* Seu código aqui */
+    const min = Math.min(...arr);
+    const max = Math.max(...arr);
+    return [min, max];
 }
